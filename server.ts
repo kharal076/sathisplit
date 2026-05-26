@@ -9,11 +9,16 @@ import fs from 'fs';
 import { createServer as createViteServer } from 'vite';
 import { GoogleGenAI, Type } from '@google/genai';
 import dotenv from 'dotenv';
+import cors from 'cors';
 
 dotenv.config();
 
 const app = express();
-const PORT = 3000;
+const PORT: number = Number(process.env.PORT) || 3000;
+
+app.use(cors({
+  origin: process.env.FRONTEND_URL || '*'
+}));
 
 // Maximum JSON request size for base64 OCR image scanner uploads
 app.use(express.json({ limit: '50mb' }));
@@ -1129,7 +1134,12 @@ app.post('/api/ocr-scan', async (req, res) => {
         },
       });
 
-      const ocrResult = JSON.parse(response.text.trim());
+      const responseText = response.text;
+      if (!responseText) {
+        throw new Error('OCR response text is undefined or empty.');
+      }
+
+      const ocrResult = JSON.parse(responseText.trim());
       return res.json({ success: true, ocrResult });
     } catch (e: any) {
       console.error('OCR Parsing Error:', e);
