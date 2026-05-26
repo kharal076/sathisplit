@@ -1,0 +1,8 @@
+{
+  "name": "SathiSplit",
+  "description": "Modern AI-powered expense sharing mobile and web application with fintech-style UI, real-time updates, and smart split logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

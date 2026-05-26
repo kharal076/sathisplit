@@ -1,0 +1,333 @@
+{
+  "users": [
+    {
+      "id": "user_kapil",
+      "name": "Kapil Kharal",
+      "email": "kapilkharal28@gmail.com",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
+      "phone": "9841234567",
+      "paymentQrUrl": ""
+    },
+    {
+      "id": "user_biraj",
+      "name": "Biraj Acharya",
+      "email": "biraj@sathisplit.com",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80",
+      "phone": "9851098765"
+    },
+    {
+      "id": "user_aarav",
+      "name": "Aarav Sharma",
+      "email": "aarav@sathisplit.com",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80",
+      "phone": "9813123456"
+    },
+    {
+      "id": "user_sneha",
+      "name": "Sneha Shrestha",
+      "email": "sneha@sathisplit.com",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
+      "phone": "9860654321"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group_nepal_trip",
+      "name": "Nepal Trip Pokhara 🏔️",
+      "description": "Trek to Ghandruk & Sarangkot hike. Sharing food, Jeeps, and tea shops.",
+      "coverUrl": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80",
+      "category": "trip",
+      "defaultCurrency": "NPR",
+      "code": "NEPAL2026",
+      "members": [
+        "user_kapil",
+        "user_biraj",
+        "user_aarav",
+        "user_sneha"
+      ],
+      "createdBy": "user_sneha",
+      "createdAt": "2026-05-10T12:00:00.000Z"
+    },
+    {
+      "id": "group_roommates",
+      "name": "Koteshwor Roommates 🏠",
+      "description": "Rent, electricity, cylinder gas, and sub-metered water bills.",
+      "coverUrl": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80",
+      "category": "roommates",
+      "defaultCurrency": "NPR",
+      "code": "KOT889",
+      "members": [
+        "user_kapil",
+        "user_biraj",
+        "user_sneha"
+      ],
+      "createdBy": "user_kapil",
+      "createdAt": "2026-05-01T08:00:00.000Z"
+    },
+    {
+      "id": "group_office",
+      "name": "Office Tech Lunch 💻",
+      "description": "Weekly team dinners, MoMos, and coffee treats.",
+      "coverUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80",
+      "category": "lunch",
+      "defaultCurrency": "USD",
+      "code": "TEAMLUNCH",
+      "members": [
+        "user_kapil",
+        "user_biraj",
+        "user_aarav"
+      ],
+      "createdBy": "user_biraj",
+      "createdAt": "2026-05-15T10:30:00.000Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp_1",
+      "groupId": "group_nepal_trip",
+      "title": "Pokhara Mountain View Hotel Rooms",
+      "amount": 18500,
+      "currency": "NPR",
+      "date": "2026-05-11",
+      "category": "travel",
+      "paidBy": "user_kapil",
+      "notes": "Pre-booked 2 rooms for two nights in Lakeside Pokhara.",
+      "splitType": "equal",
+      "splits": [
+        {
+          "userId": "user_kapil",
+          "value": 0
+        },
+        {
+          "userId": "user_biraj",
+          "value": 0
+        },
+        {
+          "userId": "user_aarav",
+          "value": 0
+        },
+        {
+          "userId": "user_sneha",
+          "value": 0
+        }
+      ],
+      "createdBy": "user_kapil",
+      "createdAt": "2026-05-11T14:20:00.000Z"
+    },
+    {
+      "id": "exp_3",
+      "groupId": "group_nepal_trip",
+      "title": "Local Buff MoMo & Thakali Lunch",
+      "amount": 4800,
+      "currency": "NPR",
+      "date": "2026-05-13",
+      "category": "food",
+      "paidBy": "user_biraj",
+      "notes": "Thakali kitchen near lakeside with special hot sauce.",
+      "splitType": "equal",
+      "splits": [
+        {
+          "userId": "user_kapil",
+          "value": 0
+        },
+        {
+          "userId": "user_biraj",
+          "value": 0
+        },
+        {
+          "userId": "user_aarav",
+          "value": 0
+        },
+        {
+          "userId": "user_sneha",
+          "value": 0
+        }
+      ],
+      "createdBy": "user_biraj",
+      "createdAt": "2026-05-13T16:45:00.000Z"
+    },
+    {
+      "id": "exp_4",
+      "groupId": "group_roommates",
+      "title": "May Apartment Rent",
+      "amount": 24000,
+      "currency": "NPR",
+      "date": "2026-05-01",
+      "category": "rent",
+      "paidBy": "user_kapil",
+      "notes": "Main 3BHK flat flat rent split evenly.",
+      "splitType": "equal",
+      "splits": [
+        {
+          "userId": "user_kapil",
+          "value": 0
+        },
+        {
+          "userId": "user_biraj",
+          "value": 0
+        },
+        {
+          "userId": "user_sneha",
+          "value": 0
+        }
+      ],
+      "createdBy": "user_kapil",
+      "createdAt": "2026-05-01T10:00:00.000Z"
+    },
+    {
+      "id": "exp_5",
+      "groupId": "group_roommates",
+      "title": "Subisu High Speed Wi-Fi bill",
+      "amount": 1800,
+      "currency": "NPR",
+      "date": "2026-05-05",
+      "category": "utilities",
+      "paidBy": "user_biraj",
+      "notes": "Annual package 150Mbps sub-fee.",
+      "splitType": "percentage",
+      "splits": [
+        {
+          "userId": "user_kapil",
+          "value": 40
+        },
+        {
+          "userId": "user_biraj",
+          "value": 30
+        },
+        {
+          "userId": "user_sneha",
+          "value": 30
+        }
+      ],
+      "createdBy": "user_biraj",
+      "createdAt": "2026-05-05T11:00:00.000Z"
+    },
+    {
+      "id": "exp_4997776",
+      "groupId": "group_nepal_trip",
+      "title": "QFX Cinemas ticket sharing",
+      "amount": 4562.7,
+      "currency": "NPR",
+      "date": "2026-05-26",
+      "category": "entertainment",
+      "paidBy": "user_kapil",
+      "notes": "Auto-extracted from receipt visual mockup date: 2026-05-18",
+      "splitType": "shares",
+      "splits": [
+        {
+          "userId": "user_kapil",
+          "value": 0
+        },
+        {
+          "userId": "user_biraj",
+          "value": 0
+        },
+        {
+          "userId": "user_aarav",
+          "value": 0
+        },
+        {
+          "userId": "user_sneha",
+          "value": 0
+        }
+      ],
+      "receiptUrl": "",
+      "createdBy": "user_kapil",
+      "createdAt": "2026-05-26T06:07:26.282Z"
+    }
+  ],
+  "settlements": [
+    {
+      "id": "set_1",
+      "groupId": "group_nepal_trip",
+      "fromUserId": "user_biraj",
+      "toUserId": "user_kapil",
+      "amount": 3500,
+      "currency": "NPR",
+      "status": "completed",
+      "paymentMethod": "esewa",
+      "referenceNo": "TXN-988319-ES",
+      "date": "2026-05-14",
+      "verifiedByRecipent": true
+    }
+  ],
+  "timeline": [
+    {
+      "id": "time_1",
+      "groupId": "group_nepal_trip",
+      "userId": "user_sneha",
+      "type": "photo",
+      "mediaUrl": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80",
+      "caption": "Pokhara mountain sunrise view! Trek starts today! 🏔️☕",
+      "timestamp": "2026-05-11T05:30:00.000Z"
+    },
+    {
+      "id": "time_2",
+      "groupId": "group_nepal_trip",
+      "userId": "user_aarav",
+      "type": "note",
+      "caption": "Biraj completed the staircase climb at Ghandruk in record time (with 3 breaks)! 😂🚶‍♂️",
+      "timestamp": "2026-05-12T17:00:00.000Z"
+    },
+    {
+      "id": "time_sys_9980",
+      "groupId": "group_nepal_trip",
+      "userId": "user_kapil",
+      "type": "activity",
+      "caption": "added bill: \"QFX Cinemas ticket sharing\" (NPR 4562.7) 🧾",
+      "timestamp": "2026-05-26T06:07:26.282Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not_1",
+      "userId": "user_kapil",
+      "type": "expense_added",
+      "title": "New Trip Expense Added",
+      "message": "Sneha added Jeep Rental worth NPR 12,000 to Nepal Trip Pokhara.",
+      "read": false,
+      "timestamp": "2026-05-12T09:05:00.000Z",
+      "link": "/group/group_nepal_trip"
+    },
+    {
+      "id": "not_2",
+      "userId": "user_kapil",
+      "type": "settlement",
+      "title": "Payment Received! 💸",
+      "message": "Biraj marked settlement of NPR 3,500 using eSewa.",
+      "read": true,
+      "timestamp": "2026-05-14T11:45:00.000Z",
+      "link": "/group/group_nepal_trip"
+    },
+    {
+      "id": "not_90249",
+      "userId": "user_biraj",
+      "type": "expense_added",
+      "title": "Shared Expense Alert",
+      "message": "Kapil Kharal added \"QFX Cinemas ticket sharing\" of NPR 4562.7.",
+      "read": false,
+      "timestamp": "2026-05-26T06:07:26.282Z",
+      "link": "/group/group_nepal_trip"
+    },
+    {
+      "id": "not_43205",
+      "userId": "user_aarav",
+      "type": "expense_added",
+      "title": "Shared Expense Alert",
+      "message": "Kapil Kharal added \"QFX Cinemas ticket sharing\" of NPR 4562.7.",
+      "read": false,
+      "timestamp": "2026-05-26T06:07:26.282Z",
+      "link": "/group/group_nepal_trip"
+    },
+    {
+      "id": "not_91174",
+      "userId": "user_sneha",
+      "type": "expense_added",
+      "title": "Shared Expense Alert",
+      "message": "Kapil Kharal added \"QFX Cinemas ticket sharing\" of NPR 4562.7.",
+      "read": false,
+      "timestamp": "2026-05-26T06:07:26.282Z",
+      "link": "/group/group_nepal_trip"
+    }
+  ]
+}
